@@ -43,3 +43,14 @@ When using curly brackets "{" and "}", use then one line below. Use a tab size f
 			 }
 
 
+### **Collum Limit**
+Colluns should have a limit of 100 caracteres, and if it's surpassed we use one linebreak. In the line below the identation, starts lined up with its statement.
+
+		Ex1: getDataTime (int month, int year, int day, int hour,
+						  int minute, int second)
+		{
+			//function
+		}
+
+		Ex2: variablesAverage = (variable1 + variable2 + variable 3 + 
+							     variable 4)/4; 
