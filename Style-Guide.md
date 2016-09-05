@@ -10,7 +10,7 @@
 + Ex2: class MathematicProfessor extends Person {}; <p>
 
 
-### **1.3 Methods: Use the camelCase standard.**
+### **1.3 Methods: Use the camelCase standard. Don't use spaces between variables or types and the braces.**
 + Ex1: int method1(int parameter1);
 + Ex2: int method2(float parameter2);
 
@@ -18,9 +18,9 @@
 + Ex1: app //Aplication
 + Ex2: GHO //Global Health Organization
 
-## Identation
+## 2. Identation
 
-### **Curly brackets**
+### ** 2.1. Curly brackets**
 When using curly brackets "{" and "}", use then one line below. Use a tab size four after every scope change. 
 
 		Ex1: if(age<18)
@@ -42,8 +42,13 @@ When using curly brackets "{" and "}", use then one line below. Use a tab size f
 			 	default:
 			 }
 
+### **2.2. Parentheses**
+With parentheses, don't use space after or before it.
 
-### **Collum Limit**
+			 Ex1: function(int variable)
+
+			
+### **2.3. Collum Limit**
 Colluns should have a limit of 100 caracteres, and if it's surpassed we use one linebreak. In the line below the identation, starts lined up with its statement.
 
 		Ex1: getDataTime (int month, int year, int day, int hour,
@@ -54,3 +59,20 @@ Colluns should have a limit of 100 caracteres, and if it's surpassed we use one 
 
 		Ex2: variablesAverage = (variable1 + variable2 + variable 3 + 
 							     variable 4)/4; 
+
+## **3. Headers**
+Every class should have an Header with the file's name and purpose.
+
+		/* Header
+		*  File Name
+		*  File purpose
+		*/
+
+### **4. Parentheses**
+All comments must be in english, starting with uppercase. For one line comment use "#", and more lines use "/**/"
+
+			 #Comment
+
+			 /*
+			 * Comment
+			 */
