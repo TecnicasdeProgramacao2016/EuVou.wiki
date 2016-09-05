@@ -1,4 +1,4 @@
-#Style Guide
+#Scope
 
 ##1. Name
 ### **1.1 Variable: Use the camelCase standard.**
