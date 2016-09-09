@@ -21,7 +21,7 @@
 ## 2. Identation
 
 ### ** 2.1. Curly brackets**
-When using curly brackets "{" and "}", use then one line below. Use a tab size four after every scope change. 
+When using curly brackets "{" and "}", use it one line below. Use a tab size four after every scope change. 
 
 		Ex1: if(age<18)
 			 {
@@ -40,6 +40,16 @@ When using curly brackets "{" and "}", use then one line below. Use a tab size f
 			 	case 3:
 			 		break;
 			 	default:
+			 }
+
+Exception: In try-catch, the "catch" parte should be on the same line.
+ 			
+			  try
+			 {
+			      #commands
+			 } catch
+			 {
+			      #comands
 			 }
 
 ### **2.2. Parentheses**
