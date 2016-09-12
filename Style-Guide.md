@@ -134,19 +134,19 @@ All comments must be in english, starting with uppercase. For one line comment u
 <br />
 
 ## **5. Markers**
- The markers will only be included in the code in upercase and with the restritions bellow.
+The markers will only be included in the code in upercase and with the restritions bellow.
 
-	When a part of the code need future rewrite, a marker “//BAD CODE” needs to be included.
+When a part of the code need future rewrite, a marker “//BAD CODE” needs to be included.
       Ex: 
 		int r = a + b  //BAD CODE
 
-	If your already start to rewrite a code and not finished yet, a marker “//NOT FINISHED” needs to be included.
+If your already start to rewrite a code and not finished yet, a marker “//NOT FINISHED” needs to be included.
       Ex:   
 		int result;
 
 		result =  firstNumber + b; // NOT FINISHED
 
-	When a conditional code have a default that don’t do nothing to do, a marker “NOTHING TO DO” needs to be included.
+When a conditional code have a default that don’t do nothing to do, a marker “NOTHING TO DO” needs to be included.
 	Ex: 
 		switch (variable)
 		{
