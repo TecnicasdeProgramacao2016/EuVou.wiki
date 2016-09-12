@@ -8,9 +8,13 @@ The aim of this document is provide guidelines and style to apply in this specif
 		Ex1: int firstVariable;
 		Ex2: float secondVariable;
 
+There is a table of variables format:
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/3764/TgOqVD.jpg)
+
+
 ### **1.2 Classes: Use the camelCase standard with the first letter in uppercase.**
-		Ex1: class Person {}; <p>
-		Ex2: class MathematicProfessor extends Person {}; <p>
+		Ex1: class Person {}; 
+		Ex2: class MathematicProfessor extends Person {};
 
 
 ### **1.3 Methods: Use the camelCase standard. Don't use spaces between variables or types and the braces.**
