@@ -1,6 +1,6 @@
 #Scope
 
-##1. Name
+##1. Name's Declaration
 ### **1.1 Variable: Use the camelCase standard.**
 + Ex1: int firstVariable;
 + Ex2: float secondVariable;
@@ -20,7 +20,7 @@
 
 ## 2. Identation
 
-### ** 2.1. Curly brackets**
+### **2.1. Curly brackets**
 When using curly brackets "{" and "}", use it one line below. Use a tab size four after every scope change. 
 
 		Ex1: if(age<18)
@@ -86,3 +86,8 @@ All comments must be in english, starting with uppercase. For one line comment u
 			 /*
 			 * Comment
 			 */
+### **5. Declarations**
+**5.1 - Return**
+All returns with values can't have paratheses.
+
+			 return finalProduct;
