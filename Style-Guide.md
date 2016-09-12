@@ -73,21 +73,23 @@ Colluns should have a limit of 100 caracteres, and if it's surpassed we use one 
 ## **3. Headers**
 Every class should have an Header with the file's name and purpose.
 
-		/* Header
-		*  File Name
-		*  File purpose
-		*/
+	/* Header
+	*  File Name
+	*  File purpose
+	*/
 
 ### **4. Parentheses**
 All comments must be in english, starting with uppercase. For one line comment use "#", and more lines use "/**/"
 
-			 #Comment
+	#Comment
 
-			 /*
-			 * Comment
-			 */
+	/*
+	* Comment
+	*/
 ### **5. Declarations**
 **5.1 - Return**
 All returns with values can't have paratheses.
 
-			 return finalProduct;
+	return finalProduct;
+
+
