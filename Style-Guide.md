@@ -11,8 +11,6 @@ Ex2:
 float secondVariable;
 ```
 
-		
-		
 
 There is a table of variables format:
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/3764/TgOqVD.jpg)
@@ -51,12 +49,16 @@ int method2(float parameter2);
 ### **2.1. Curly brackets**
 When using curly brackets "{" and "}", use it one line below. Use a tab size four after every scope change. 
 
-		Ex1: if(age<18)
-			 {
-				//Code
-			 }
-
-		Ex2: switch(number)
+		Ex1: 
+```java
+if(age<18)
+{
+	//Code
+}
+```
+		Ex2: 
+```java
+switch(number)
 			 {
 				case 1:
 				{
@@ -69,7 +71,7 @@ When using curly brackets "{" and "}", use it one line below. Use a tab size fou
 			 		break;
 			 	default:
 			 }
-
+```
 Exception: In try-catch, the "catch" parte should be on the same line.
  			
 		try
