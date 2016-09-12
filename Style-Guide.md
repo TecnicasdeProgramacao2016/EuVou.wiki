@@ -44,18 +44,18 @@ When using curly brackets "{" and "}", use it one line below. Use a tab size fou
 
 Exception: In try-catch, the "catch" parte should be on the same line.
  			
-			  try
-			 {
-			      #commands
-			 } catch
-			 {
-			      #comands
-			 }
+		try
+		{
+		  #commands
+		} catch
+		{
+		  #comands
+		}
 
 ### **2.2. Parentheses**
 With parentheses, don't use space after or before it.
 
-			 Ex1: function(int variable)
+		Ex1: function(int variable)
 
 			
 ### **2.3. Collum Limit**
@@ -73,23 +73,23 @@ Colluns should have a limit of 100 caracteres, and if it's surpassed we use one 
 ## **3. Headers**
 Every class should have an Header with the file's name and purpose.
 
-	/* Header
-	*  File Name
-	*  File purpose
-	*/
+		/* Header
+		*  File Name
+		*  File purpose
+		*/
 
 ### **4. Parentheses**
 All comments must be in english, starting with uppercase. For one line comment use "#", and more lines use "/**/"
 
-	#Comment
+		#Comment
 
-	/*
-	* Comment
-	*/
+		/*
+		* Comment
+		*/
 ### **5. Declarations**
 **5.1 - Return**
 All returns with values can't have paratheses.
 
-	return finalProduct;
+		return finalProduct;
 
 
