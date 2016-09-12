@@ -1,5 +1,5 @@
 
-The aim of this document is provide guidelines and style to apply in this specific software. This document is presented in two languages: English; and Portuguese.
+
 ##1. Name's Declaration
 ### **1.1 Variable: Use the camelCase standard.**
 Ex1: 
