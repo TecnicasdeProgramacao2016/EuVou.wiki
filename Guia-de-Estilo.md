@@ -54,20 +54,21 @@ Exceções: No try-catch, a parte do "catch" deve estar na mesma linha.
 		  #comands
 		}
 
-### **2.2. Parentheses**
+### **2.2. Parênteses**
+Com parentetes, não utilize espaço depois deles.
 With parentheses, don't use space after or before it.
 
 		Ex1: function(int variable)
 
 
-### **2.2. Brackets**
+### **2.2. Colchetes**
+Com colchetes, não utilize espaço depois deles.
 Whith brackets, don't use space after or before it.
 
 		Ex1: full_name[1] = "Name"
 
-### **2.3. Collum Limit**
-Colluns should have a limit of 100 caracteres, and if it's surpassed we use one linebreak. In the line below the identation, starts lined up with its statement.
-
+### **2.3. Quebra-de-linha**
+Cada linha deve ter no máximo 100 carácteres, e se isto for ultrapassado deve utilizar a quebra de linha. Na linha abaixo a identação, começa com o alinhamento com outras declarações.
 		Ex1: getDataTime (int month, int year, int day, int hour,
 						  int minute, int second)
 		{
@@ -81,8 +82,7 @@ Colluns should have a limit of 100 caracteres, and if it's surpassed we use one 
 <br />
 <br />
 ## **3. Headers**
-Every class should have an Header with the file's name and purpose.
-
+Toda classe deve ter um header como o nome do arquivo e o propoósito.
 		Ex1: /* Header
 		      *  File Name
 		      *  File purpose
@@ -92,9 +92,8 @@ Every class should have an Header with the file's name and purpose.
 <br />
 <br />
 
-## **4. Comentaries**
-All comments must be in english, starting with uppercase. For one line comment use "#", and more lines use "/**/"
-
+## **4. Comentários**
+Todos comentários devem estar em inglês, começando com letra maíuscula. Para comentários de uma linha utilize "//", e para comentários maior que uma linha "/**/".
 		Ex1: #Comment
 
 		Ex2: /*
@@ -105,12 +104,12 @@ All comments must be in english, starting with uppercase. For one line comment u
 <br />
 <br />
 
-## **5. Markers**
- When a part of the code need future rewrite use //BAD CODE
+## **5. Marcadores**
+ Quando uma parte do código precisa  de refatoração. //BAD CODE
 
 		Ex1: int r = a + b  //BAD CODE
 
- If your already start to rewrite a code and not finished yet //NOT FINISHED
+ Se já foi inicializado a refatoração do código e isto ainda não foi terminado. //NOT FINISHED
  
 		Ex2: funtion(param1,param2)
 		     {
@@ -122,12 +121,12 @@ All comments must be in english, starting with uppercase. For one line comment u
 <br />
 
 
-## **6. Operands and Atribution Signs**
+## **6. Operações e Atribuições de Sinais**
 
-Both of them use the same standard: space between words or numbers.
+Ambos devem usar como padrão: Espaço entre palavras ou números.
 
 		Ex1: for(int i = 0; i <= 2; i++);
 		Ex2: b = c + a;
 
-Ps: In example one, notice that for increment operation is not use space between the number and the operand.
+Ps: No exemplo um, note que para a operação de incremento não é utilizado espaço entre o número e o operando.
 
