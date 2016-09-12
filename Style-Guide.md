@@ -93,8 +93,10 @@ Every class should have an Header with the file's name and purpose.
 		      *  File purpose
 		      */
 
-<p>
-<p>
+<br />
+<br />
+<br />
+
 ## **4. Comentaries**
 All comments must be in english, starting with uppercase. For one line comment use "#", and more lines use "/**/"
 
@@ -104,6 +106,9 @@ All comments must be in english, starting with uppercase. For one line comment u
 		     * Comment
 		     */
 
+<br />
+<br />
+<br />
 
 ## **5. Markers**
  When a part of the code need future rewrite use //BAD CODE
@@ -116,6 +121,10 @@ All comments must be in english, starting with uppercase. For one line comment u
 		     {
 		          //NOT FINISHED
 		     }
+
+<br />
+<br />
+<br />
 
 
 ## **6. Operands and Atribution Signs**
