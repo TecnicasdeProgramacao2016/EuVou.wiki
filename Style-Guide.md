@@ -2,21 +2,41 @@
 The aim of this document is provide guidelines and style to apply in this specific software. This document is presented in two languages: English; and Portuguese.
 ##1. Name's Declaration
 ### **1.1 Variable: Use the camelCase standard.**
-		Ex1: int firstVariable;
-		Ex2: float secondVariable;
+Ex1: 
+```java
+int firstVariable;
+```
+Ex2: 
+```java
+float secondVariable;
+```
+
+		
+		
 
 There is a table of variables format:
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/3764/TgOqVD.jpg)
 
 
 ### **1.2 Classes: Use the camelCase standard with the first letter in uppercase.**
-		Ex1: class Person {}; 
-		Ex2: class MathematicProfessor extends Person {};
-
+Ex1:
+```java
+class Person {}; 
+```
+Ex2: 
+```java
+class MathematicProfessor extends Person {};
+```
 
 ### **1.3 Methods: Use the camelCase standard. Don't use spaces between variables or types and the braces.**
-		Ex1: int method1(int parameter1);
-		Ex2: int method2(float parameter2);
+Ex1:
+```java
+int method1(int parameter1);
+```
+Ex2:
+```java
+int method2(float parameter2);
+```	 
 
 ### **1.4 Abbreviations: Use it just in variables, and, when declared, and should have and comentary explaining it.**
 		Ex1: app //Aplication
