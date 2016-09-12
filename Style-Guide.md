@@ -1,4 +1,7 @@
 #Scope
+
+<br />
+
 The aim of this document is provide guidelines and style to apply in this specific software. This document is presented in two languages: English; and Portuguese.
 ##1. Name's Declaration
 ### **1.1 Variable: Use the camelCase standard.**
@@ -18,9 +21,10 @@ The aim of this document is provide guidelines and style to apply in this specif
 		Ex1: app //Aplication
 		Ex2: GHO //Global Health Organization
 
-<p>
-<p>
-<p>
+<br />
+<br />
+<br />
+
 ## 2. Identation
 
 ### **2.1. Curly brackets**
@@ -78,9 +82,9 @@ Colluns should have a limit of 100 caracteres, and if it's surpassed we use one 
 		Ex2: variablesAverage = (variable1 + variable2 + variable 3 + 
 							     variable 4)/4; 
 
-<p>
-<p>
-<p>
+<br />
+<br />
+<br />
 ## **3. Headers**
 Every class should have an Header with the file's name and purpose.
 
