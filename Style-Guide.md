@@ -2,21 +2,21 @@
 
 ##1. Name's Declaration
 ### **1.1 Variable: Use the camelCase standard.**
-+ Ex1: int firstVariable;
-+ Ex2: float secondVariable;
+		Ex1: int firstVariable;
+		Ex2: float secondVariable;
 
 ### **1.2 Classes: Use the camelCase standard with the first letter in uppercase.**
-+ Ex1: class Person {}; <p>
-+ Ex2: class MathematicProfessor extends Person {}; <p>
+		Ex1: class Person {}; <p>
+		Ex2: class MathematicProfessor extends Person {}; <p>
 
 
 ### **1.3 Methods: Use the camelCase standard. Don't use spaces between variables or types and the braces.**
-+ Ex1: int method1(int parameter1);
-+ Ex2: int method2(float parameter2);
+		Ex1: int method1(int parameter1);
+		Ex2: int method2(float parameter2);
 
 ### **1.4 Abbreviations: Use it just in variables, and, when declared, and should have and comentary explaining it.**
-+ Ex1: app //Aplication
-+ Ex2: GHO //Global Health Organization
+		Ex1: app //Aplication
+		Ex2: GHO //Global Health Organization
 
 <p>
 <p>
