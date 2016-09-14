@@ -57,14 +57,12 @@ Exceções: No try-catch, a parte do "catch" deve estar na mesma linha.
 
 ### **2.2. Parênteses**
 Com parentetes, não utilize espaço depois deles.
-With parentheses, don't use space after or before it.
 
 		Ex1: function(int variable)
 
 
 ### **2.2. Colchetes**
 Com colchetes, não utilize espaço depois deles.
-Whith brackets, don't use space after or before it.
 
 		Ex1: full_name[1] = "Name"
 
