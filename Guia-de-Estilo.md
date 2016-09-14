@@ -116,6 +116,19 @@ Todos comentários devem estar em inglês, começando com letra maíuscula. Para
 		          //NOT FINISHED
 		     }
 
+Quando uma condicional tiver tiver um "default" que não faz nada, um marcador "NOTHING TO DO" precisa ser incluído.
+
+	Ex: 
+    	switch (variable)
+    	{
+        	case 1: 
+            		x++;
+        	case 2: 
+            		x--;
+        	default: 
+            		//NOTHING TO DO
+    	}
+
 <br />
 <br />
 <br />
