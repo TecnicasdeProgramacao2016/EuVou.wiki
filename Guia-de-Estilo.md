@@ -25,6 +25,7 @@
 
 ### **2.1. Chaves**
 Quando utilizar chaves "{" e "}", utilize na linha de baixo. Utilize um tab tamanho quatro depois da declaração de todos os escopos.
+
 		Ex1: if(age<18)
 			 {
 				//Code
