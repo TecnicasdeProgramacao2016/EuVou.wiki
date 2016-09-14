@@ -1,8 +1,12 @@
 
 ##1. Declaração de nomes
 ### **1.1 Variáveis: Use CamelCase como padrão.**
-		Ex1: int firstVariable;
-		Ex2: float secondVariable;
+Ex1: 
+```java		
+int firstVariable;
+Ex2: 
+```java		
+float secondVariable;
 
 ### **1.2 Classes: Use camelCase como padrão. Além disso, a primeira letra de cada variável deve estar em letra maiúscula.**
 		Ex1: class Person {}; 
