@@ -83,11 +83,13 @@ Cada linha deve ter no máximo 100 carácteres, e se isto for ultrapassado deve 
 <br />
 ## **3. Headers**
 Toda classe deve ter um header como o nome do arquivo e o propoósito.
-		Ex1: /* Header
-		      *  File Name
-		      *  File purpose
-		      */
 
+		Ex1: /*
+ 		* File name: arquiveName.
+ 		* File pourpose: This file have de pourpose to be an example.
+ 		* Created by creator on 01/01/01.
+ 		* Edited by: editor on 02/02/02.
+ 		*/
 <br />
 <br />
 <br />
