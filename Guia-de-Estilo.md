@@ -65,10 +65,10 @@ switch(number)
          break;
      }
      case 2:
-	break;
+	 break;
 
      case 3:
-	break;
+	 break;
      
      default:
 }
@@ -78,10 +78,10 @@ Ex1:
 ```java		
 try
 {
-     #commands
+     //commands
 }catch
 {
-     #commands
+     //commands
 }
 ```		
 
