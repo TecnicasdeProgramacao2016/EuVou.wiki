@@ -61,13 +61,15 @@ switch(number)
 {
      case 1:
      {
-	//Use curly brackets just if the case have more than one line.
-	break;
+         //Use curly brackets just if the case have more than one line.
+         break;
      }
-        case 2:
+     case 2:
 	break;
+
      case 3:
 	break;
+     
      default:
 }
 ```		
@@ -77,7 +79,7 @@ Ex1:
 try
 {
      #commands
-} catch
+}catch
 {
      #commands
 }
@@ -104,7 +106,7 @@ Cada linha deve ter no máximo 100 carácteres, e se isto for ultrapassado deve 
 Ex1:
 ```java		 
 getDataTime (int month, int year, int day, int hour,
-			    int minute, int second)
+	     int minute, int second)
 {
      //function
 }
@@ -112,7 +114,7 @@ getDataTime (int month, int year, int day, int hour,
 Ex2: 
 ```java		
 variablesAverage = (variable1 + variable2 + variable 3 + 
-					   variable 4)/4; 
+		    variable 4)/4; 
 ```		
 <br />
 <br />
@@ -158,11 +160,11 @@ Ex1:
 int r = a + b  //BAD CODE
 ```		
 Se já foi inicializado a refatoração do código e isto ainda não foi terminado. 
-Ex1:
+Ex2:
 ```java		
 //NOT FINISHED
-```java		
-Ex2:
+```		
+Ex3:
 ```java		
 funtion(param1,param2)
 {
