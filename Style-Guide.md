@@ -76,10 +76,10 @@ Exception: In try-catch, the "catch" parte should be on the same line.
  			
 		try
 		{
-		  #commands
+		  //commands
 		} catch
 		{
-		  #comands
+		  //comands
 		}
 
 ### **2.2. Parentheses**
