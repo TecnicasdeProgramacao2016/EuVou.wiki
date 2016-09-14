@@ -32,9 +32,14 @@ int method2(float parameter2);
 ```		
 
 ### **1.4 Abreviações: Utilize abreviações apenas para variáveis, e quando declaradas, estas devem apresentar um comentário explicativo.**
-Ex1: app //Aplication
-Ex2: GHO //Global Health Organization
-
+Ex1:
+```java		
+app //Aplication
+```		
+Ex2:
+```java		
+GHO //Global Health Organization
+```	
 <br />
 <br />
 <br />
