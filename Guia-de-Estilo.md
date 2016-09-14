@@ -127,8 +127,6 @@ Ex1:
 /*
  * File name: arquiveName.
  * File pourpose: This file have de pourpose to be an example.
- * Created by creator on 01/01/01.
- * Edited by: editor on 02/02/02.
  */
 ```	
 <br />
