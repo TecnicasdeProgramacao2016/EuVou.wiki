@@ -4,22 +4,36 @@
 Ex1: 
 ```java		
 int firstVariable;
+```
 Ex2: 
 ```java		
 float secondVariable;
+```	
 
 ### **1.2 Classes: Use camelCase como padrão. Além disso, a primeira letra de cada variável deve estar em letra maiúscula.**
-		Ex1: class Person {}; 
-		Ex2: class MathematicProfessor extends Person {};
+Ex1:
+```java		
+class Person {}; 
+```		
+Ex2:
+```java		
+ class MathematicProfessor extends Person {};
+```		
 
 
 ### **1.3 Métodos: Use  camelCase como padrão. Não utilize espaços entre variáveis ou colchetes.**
-		Ex1: int method1(int parameter1);
-		Ex2: int method2(float parameter2);
+Ex1: 
+```java		
+int method1(int parameter1);
+```		
+Ex2:
+```java		 
+int method2(float parameter2);
+```		
 
 ### **1.4 Abreviações: Utilize abreviações apenas para variáveis, e quando declaradas, estas devem apresentar um comentário explicativo.**
-		Ex1: app //Aplication
-		Ex2: GHO //Global Health Organization
+Ex1: app //Aplication
+Ex2: GHO //Global Health Organization
 
 <br />
 <br />
@@ -29,82 +43,104 @@ float secondVariable;
 
 ### **2.1. Chaves**
 Quando utilizar chaves "{" e "}", utilize na linha de baixo. Utilize um tab tamanho quatro depois da declaração de todos os escopos.
-
-		Ex1: if(age<18)
-			 {
-				//Code
-			 }
-
-		Ex2: switch(number)
-			 {
-				case 1:
-				{
-					//Use curly brackets just if the case have more than one line.
-			 		break;
-				}
-			 	case 2:
-			 		break;
-			 	case 3:
-			 		break;
-			 	default:
-			 }
-
+Ex1: 
+```java		
+if(age<18)
+{
+    //Code
+}
+```
+Ex2:
+```java		
+switch(number)
+{
+     case 1:
+     {
+	//Use curly brackets just if the case have more than one line.
+	break;
+     }
+     case 2:
+	break;
+     case 3:
+	break;
+     default:
+}
+```		
 Exceções: No try-catch, a parte do "catch" deve estar na mesma linha.
-
-		try
-		{
-		  #commands
-		} catch
-		{
-		  #comands
-		}
+Ex1:
+```java		
+try
+{
+  #commands
+} catch
+{
+  #comands
+}
+```		
 
 ### **2.2. Parênteses**
 Com parentetes, não utilize espaço depois deles.
-
-		Ex1: function(int variable)
+Ex1:
+```java		
+function(int variable)
+```		
 
 
 ### **2.2. Colchetes**
 Com colchetes, não utilize espaço depois deles.
-
-		Ex1: full_name[1] = "Name"
+Ex1:
+```java		
+full_name[1] = "Name"
+```		
 
 ### **2.3. Quebra-de-linha**
 Cada linha deve ter no máximo 100 carácteres, e se isto for ultrapassado deve utilizar a quebra de linha. Na linha abaixo a identação, começa com o alinhamento com outras declarações.
 
-		Ex1: getDataTime (int month, int year, int day, int hour,
-						  int minute, int second)
-		{
-			//function
-		}
-
-		Ex2: variablesAverage = (variable1 + variable2 + variable 3 + 
-							     variable 4)/4; 
-
+Ex1:
+```java		 
+getDataTime (int month, int year, int day, int hour,
+			    int minute, int second)
+{
+    //function
+}
+```		
+Ex2: 
+```java		
+variablesAverage = (variable1 + variable2 + variable 3 + 
+					   variable 4)/4; 
+```		
 <br />
 <br />
 <br />
 ## **3. Headers**
 Toda classe deve ter um header como o nome do arquivo e o propoósito.
 
-		Ex1: /*
- 		* File name: arquiveName.
- 		* File pourpose: This file have de pourpose to be an example.
- 		* Created by creator on 01/01/01.
- 		* Edited by: editor on 02/02/02.
- 		*/
+Ex1:
+```java		
+/*
+ * File name: arquiveName.
+ * File pourpose: This file have de pourpose to be an example.
+ * Created by creator on 01/01/01.
+ * Edited by: editor on 02/02/02.
+ */
+```	
 <br />
 <br />
 <br />
 
 ## **4. Comentários**
 Todos comentários devem estar em inglês, começando com letra maíuscula. Para comentários de uma linha utilize "//", e para comentários maior que uma linha "/**/".
-		Ex1: #Comment
-
-		Ex2: /*
-		     * Comment
-		     */
+Ex1:
+```java		
+ //Comment
+```		
+Ex2: 
+```java		
+/*
+    Comment line_1
+    COmment line_2
+*/
+```
 
 <br />
 <br />
@@ -112,10 +148,12 @@ Todos comentários devem estar em inglês, começando com letra maíuscula. Para
 
 ## **5. Marcadores**
  Quando uma parte do código precisa  de refatoração. //BAD CODE
+Ex1: 
+```java		
+int r = a + b  //BAD CODE
+```		
 
-		Ex1: int r = a + b  //BAD CODE
-
- Se já foi inicializado a refatoração do código e isto ainda não foi terminado. //NOT FINISHED
+Se já foi inicializado a refatoração do código e isto ainda não foi terminado. //NOT FINISHED
  
 		Ex2: funtion(param1,param2)
 		     {
