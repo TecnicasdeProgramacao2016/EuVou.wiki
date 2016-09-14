@@ -64,7 +64,7 @@ switch(number)
 	//Use curly brackets just if the case have more than one line.
 	break;
      }
-     case 2:
+        case 2:
 	break;
      case 3:
 	break;
@@ -76,10 +76,10 @@ Ex1:
 ```java		
 try
 {
-  #commands
+     #commands
 } catch
 {
-  #comands
+     #commands
 }
 ```		
 
@@ -106,7 +106,7 @@ Ex1:
 getDataTime (int month, int year, int day, int hour,
 			    int minute, int second)
 {
-    //function
+     //function
 }
 ```		
 Ex2: 
@@ -137,13 +137,13 @@ Ex1:
 Todos comentários devem estar em inglês, começando com letra maíuscula. Para comentários de uma linha utilize "//", e para comentários maior que uma linha "/**/".
 Ex1:
 ```java		
- //Comment
+//Comment
 ```		
 Ex2: 
 ```java		
 /*
-    Comment line_1
-    COmment line_2
+     Comment line_1
+     COmment line_2
 */
 ```
 
@@ -157,26 +157,37 @@ Ex1:
 ```java		
 int r = a + b  //BAD CODE
 ```		
-
-Se já foi inicializado a refatoração do código e isto ainda não foi terminado. //NOT FINISHED
- 
-		Ex2: funtion(param1,param2)
-		     {
-		          //NOT FINISHED
-		     }
-
+Se já foi inicializado a refatoração do código e isto ainda não foi terminado. 
+Ex1:
+```java		
+//NOT FINISHED
+```java		
+Ex2:
+```java		
+funtion(param1,param2)
+{
+     //NOT FINISHED
+}
+```	
 Quando uma condicional tiver tiver um "default" que não faz nada, um marcador "NOTHING TO DO" precisa ser incluído.
 
-	Ex: 
-    	switch (variable)
-    	{
-        	case 1: 
-            		x++;
-        	case 2: 
-            		x--;
-        	default: 
-            		//NOTHING TO DO
-    	}
+Ex1: 
+```java		
+switch (variable)
+{
+     case 1:
+          x++;
+          break;
+
+     case 2:
+          x--;
+          break;
+   
+     default: 
+          //NOTHING TO DO
+    
+}
+```		
 
 <br />
 <br />
@@ -187,8 +198,13 @@ Quando uma condicional tiver tiver um "default" que não faz nada, um marcador "
 
 Ambos devem usar como padrão: Espaço entre palavras ou números.
 
-		Ex1: for(int i = 0; i <= 2; i++);
-		Ex2: b = c + a;
-
+Ex1: 
+```java		
+for(int i = 0; i <= 2; i++);
+```		
+Ex2:
+```java		
+b = c + a;
+```
 Ps: No exemplo um, note que para a operação de incremento não é utilizado espaço entre o número e o operando.
 
