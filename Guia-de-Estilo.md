@@ -68,6 +68,7 @@ Com colchetes, não utilize espaço depois deles.
 
 ### **2.3. Quebra-de-linha**
 Cada linha deve ter no máximo 100 carácteres, e se isto for ultrapassado deve utilizar a quebra de linha. Na linha abaixo a identação, começa com o alinhamento com outras declarações.
+
 		Ex1: getDataTime (int month, int year, int day, int hour,
 						  int minute, int second)
 		{
