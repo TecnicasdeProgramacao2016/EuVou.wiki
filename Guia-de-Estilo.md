@@ -50,7 +50,7 @@ GHO //Global Health Organization
 Quando utilizar chaves "{" e "}", utilize na linha de baixo. Utilize um tab tamanho quatro depois da declaração de todos os escopos.
 Ex1: 
 ```java		
-if(age<18)
+if(age < 18)
 {
     //Code
 }
