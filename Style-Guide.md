@@ -111,10 +111,12 @@ Colluns should have a limit of 100 caracteres, and if it's surpassed we use one 
 ## **3. Headers**
 Every class should have an Header with the file's name and purpose.
 
-		Ex1: /* Header
-		      *  File Name
-		      *  File purpose
-		      */
+		Ex1: Ex1: /*
+    		* File name: arquiveName.
+    		* File pourpose: This file have de pourpose to be an example.
+    		* Created by creator on 01/01/01.
+    		* Edited by: editor on 02/02/02.
+    		*/
 
 <br />
 <br />
