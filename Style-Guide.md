@@ -70,7 +70,8 @@ When using curly brackets "{" and "}", use it one line below. Use a tab size fou
 Ex1: 
 
 ```java
-if(isPasswordValid == false){
+if(isPasswordValid == false)
+{
     passwordField.requestFocus();
     passwordField.setError(loginValidation.getInvalidPasswordMessage());
 }
