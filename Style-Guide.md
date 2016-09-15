@@ -1,3 +1,24 @@
+## Summary
+1. Name's Declaration  
+1.1. Variable: Use the camelCase standard.<br />
+1.2. Classes: Use the camelCase standard with the first letter in uppercase.<br />
+1.3. Methods: Use the camelCase standard. Don't use spaces between variables or types and the braces.<br />
+1.4. Abbreviations: Use it just in variables, and, when declared, and should have and comentary explaining it.<br />
+
+2. Identation
+2.1. Curly brackets <br />
+2.2. Parentheses <br />
+2.3. Collum Limit <br />
+
+3. Headers
+
+4. Comentaries
+
+5. Markers
+
+6. Operands and Atribution Signs
+***
+
 
 
 ##1. Name's Declaration
@@ -64,7 +85,7 @@ int id = item.getItemId(); //id is a identifier
 
 ## 2. Identation
 
-### **2.1. Curly brackets**
+### **2.1 Curly brackets**
 When using curly brackets "{" and "}", use it one line below. Use a tab size four after every scope change. 
 
 Ex1: 
@@ -74,6 +95,9 @@ if(isPasswordValid == false)
 {
     passwordField.requestFocus();
     passwordField.setError(loginValidation.getInvalidPasswordMessage());
+}
+else
+{
 }
 ```
 
@@ -107,7 +131,7 @@ try
 }
 ```
 
-### **2.2. Parentheses**
+### **2.2 Parentheses**
 With parentheses, don't use space after or before it.
 
 Ex1:
@@ -116,7 +140,7 @@ Ex1:
 function(int variable)
 ```
 
-### **2.2. Brackets**
+### **2.3 Brackets**
 Whith brackets, don't use space after or before it.
 
 Ex1: 
@@ -125,7 +149,7 @@ Ex1:
 full_name[1] = "Name"
 ```
 
-### **2.3. Collum Limit**
+### **2.3 Collum Limit**
 Colluns should have a limit of 100 caracteres, and if it's surpassed we use one linebreak. In the line below the identation, starts lined up with its statement.
 
 Ex1: 
