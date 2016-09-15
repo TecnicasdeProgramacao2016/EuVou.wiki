@@ -3,32 +3,40 @@
 ### **1.1 Variáveis: Use CamelCase como padrão.**
 Ex1: 
 ```java		
-int firstVariable;
+private int itemId; //this is fine
 ```
 Ex2: 
 ```java		
-float secondVariable;
+private int   itemId;  //permitted, but future edits 
 ```	
 
 ### **1.2 Classes: Use camelCase como padrão. Além disso, a primeira letra de cada variável deve estar em letra maiúscula.**
 Ex1:
 ```java		
-class Person {}; 
+public class EventConsultation extends AppCompatActivity implements RadioGroup.OnCheckedChangeListener
+{
+}
 ```		
 Ex2:
 ```java		
- class MathematicProfessor extends Person {};
+public class LoginActivity extends AppCompatActivity implements View.OnClickListener 
+{
+}
 ```		
 
 
 ### **1.3 Métodos: Use  camelCase como padrão. Não utilize espaços entre variáveis ou colchetes.**
 Ex1: 
 ```java		
-int method1(int parameter1);
+protected void onCreate(Bundle savedInstanceState)
+{
+}
 ```		
 Ex2:
 ```java		 
-int method2(float parameter2);
+private void initViews()
+{
+}
 ```		
 
 ### **1.4 Abreviações: Utilize abreviações apenas para variáveis, e quando declaradas, estas devem apresentar um comentário explicativo.**
@@ -38,7 +46,7 @@ app //Aplication
 ```		
 Ex2:
 ```java		
-GHO //Global Health Organization
+int id = item.getItemId(); //id is a identifier
 ```	
 <br />
 <br />
@@ -50,9 +58,13 @@ GHO //Global Health Organization
 Quando utilizar chaves "{" e "}", utilize na linha de baixo. Utilize um tab tamanho quatro depois da declaração de todos os escopos.
 Ex1: 
 ```java		
-if(age < 18)
+if(isPasswordValid == false)
 {
-    //Code
+    passwordField.requestFocus();
+    passwordField.setError(loginValidation.getInvalidPasswordMessage());
+}
+else
+{
 }
 ```
 Ex2:
@@ -78,10 +90,10 @@ Ex1:
 ```java		
 try
 {
-     //commands
-}catch
+    json = new JSONObject(str);
+}catch (JSONException exceptionJSON)
 {
-     //commands
+    exceptionJSON.printStackTrace();
 }
 ```		
 
@@ -137,14 +149,14 @@ Ex1:
 Todos comentários devem estar em inglês, começando com letra maíuscula. Para comentários de uma linha utilize "//", e para comentários maior que uma linha "/**/".
 Ex1:
 ```java		
-//Comment
+//Inflate the menu
 ```		
 Ex2: 
 ```java		
 /*
-     Comment line_1
-     COmment line_2
-*/
+ *Validates and set user alteration
+ *to  user
+ */
 ```
 
 <br />
@@ -200,7 +212,9 @@ Ambos devem usar como padrão: Espaço entre palavras ou números.
 
 Ex1: 
 ```java		
-for(int i = 0; i <= 2; i++);
+for(int i = 0; i < idCategories.size(); i++)
+{
+}
 ```		
 Ex2:
 ```java		
