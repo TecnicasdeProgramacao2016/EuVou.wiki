@@ -37,8 +37,18 @@ int method2(float parameter2);
 ```  
 
 ### **1.4 Abbreviations: Use it just in variables, and, when declared, and should have and comentary explaining it.**
-        Ex1: app //Aplication
-        Ex2: GHO //Global Health Organization
+
+Ex1: 
+
+```java
+app //Aplication
+```
+
+Ex2: 
+
+```java
+GHO //Global Health Organization
+```
 
 <br />
 <br />
@@ -170,7 +180,7 @@ The markers will only be included in the code in upercase and with the restritio
 
 When a part of the code need future rewrite, a marker “//BAD CODE” needs to be included.
       
-    Ex: 
+Ex1: 
 
 ```java
 int r = a + b  //BAD CODE
@@ -178,13 +188,14 @@ int r = a + b  //BAD CODE
 
 If your already start to rewrite a code and not finished yet, a marker “//NOT FINISHED” needs to be included.
       
-    Ex:   
+Ex2:   
 
 ```java
 int result;
 
 result =  firstNumber + b; // NOT FINISHED
 ```
+
 When a conditional code have a default that don’t do nothing to do, a marker “NOTHING TO DO” needs to be included.
 
 Ex: 
