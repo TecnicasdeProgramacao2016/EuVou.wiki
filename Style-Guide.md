@@ -314,3 +314,5 @@ Ex2:
 ```java
 /** Comment of one line in Javadoc */
 ```
+
+Ps.: To make this wiki some techniques were used according [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html#s2.1-file-name)
