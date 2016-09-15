@@ -4,11 +4,11 @@
 ### **1.1 Variable: Use the camelCase standard.**
 Ex1: 
 ```java
-int firstVariable;
+private JSONObject eventDATA;
 ```
 Ex2: 
 ```java
-float secondVariable;
+private SearchView searchView
 ```
 
 
@@ -19,21 +19,29 @@ There is a table of variables format:
 ### **1.2 Classes: Use the camelCase standard with the first letter in uppercase.**
 Ex1:
 ```java
-class Person {}; 
+public class EventConsultation extends AppCompatActivity implements RadioGroup.OnCheckedChangeListener
+{
+}
 ```
 Ex2: 
 ```java
-class MathematicProfessor extends Person {};
+public class LoginActivity extends AppCompatActivity implements View.OnClickListener 
+{
+}
 ```
 
 ### **1.3 Methods: Use the camelCase standard. Don't use spaces between variables or types and the braces.**
 Ex1:
 ```java
-int method1(int parameter1);
+protected void onCreate(Bundle savedInstanceState)
+{
+}
 ```
 Ex2:
 ```java
-int method2(float parameter2);
+private void initViews()
+{
+}
 ```  
 
 ### **1.4 Abbreviations: Use it just in variables, and, when declared, and should have and comentary explaining it.**
@@ -47,7 +55,7 @@ app //Aplication
 Ex2: 
 
 ```java
-GHO //Global Health Organization
+int id = item.getItemId(); //id is a identifier
 ```
 
 <br />
@@ -62,9 +70,9 @@ When using curly brackets "{" and "}", use it one line below. Use a tab size fou
 Ex1: 
 
 ```java
-if(age<18)
-{
-    //Code
+if(isPasswordValid == false){
+    passwordField.requestFocus();
+    passwordField.setError(loginValidation.getInvalidPasswordMessage());
 }
 ```
 
@@ -91,10 +99,10 @@ Exception: In try-catch, the "catch" parte should be on the same line.
 ```java
 try
 {
-  //commands
-} catch
+    json = new JSONObject(str);
+}catch (JSONException exceptionJSON)
 {
-  //comands
+    exceptionJSON.printStackTrace();
 }
 ```
 
@@ -160,16 +168,17 @@ All comments must be in english, starting with uppercase. For one line comment u
 Ex1: 
 
 ```java
-//Comment
+//Inflate the menu
 ```
 
 Ex2: 
 
 ```java
 /*
- * Comment
+ *Validates and set user alteration
+ *to  user
  */
- ```
+```
 
 <br />
 <br />
@@ -193,22 +202,32 @@ Ex2:
 ```java
 int result;
 
-result =  firstNumber + b; // NOT FINISHED
+result =  firstNumber + b; //NOT FINISHED
 ```
+
+Ex3:
+
+```java
+default:
+    //NOTHING TO DO
+    break;
+```
+
+
 
 When a conditional code have a default that don’t do nothing to do, a marker “NOTHING TO DO” needs to be included.
 
 Ex: 
 
 ```java
-switch (variable)
+
+switch (checkedButton)
 {
-    case 1: 
-        x++;
-    case 2: 
-        x--;
-    default: 
+    case id.radio_events:
+   //CODE
+    default:
         //NOTHING TO DO
+        break;
 }
 ```
 
@@ -224,7 +243,9 @@ Both of them use the same standard: space between words or numbers.
 Ex1: 
 
 ```java
-for(int i = 0; i <= 2; i++);
+for(int i = 0; i < idCategories.size(); i++)
+{
+}
 ```
 
 Ex2: 
