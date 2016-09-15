@@ -289,10 +289,9 @@ b = c + a;
 ```
 Ps: In example one, notice that for increment operation is not use space between the number and the operand.
 
-## **7. Javadoc - Will be implemented on code soon**
+## **7.Javadoc**
 
-The basic formatting of Javadoc blocks is as seen in this example:
-
+The basic formatting of Javadoc blocks is as seen in this example below. This tool should be used in classes and methods;
 Ex1:
 ```java
 /**
@@ -306,4 +305,6 @@ Ex2:
 /** Comment of one line in Javadoc */
 ```
 
-Ps.: To make this wiki some techniques were used according [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html#s2.1-file-name)
+## **8.References**
+
+ To make this wiki some techniques were used according [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html#s2.1-file-name)
