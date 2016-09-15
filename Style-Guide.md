@@ -3,7 +3,8 @@
 1.1. Variable: Use the camelCase standard.<br />
 1.2. Classes: Use the camelCase standard with the first letter in uppercase.<br />
 1.3. Methods: Use the camelCase standard. Don't use spaces between variables or types and the braces.<br />
-1.4. Abbreviations: Use it just in variables, and, when declared, and should have and comentary explaining it.<br />
+1.4. Abbreviations: Use it just in variables, and, when declared, and should have and comentary explaining it<br />
+
 
 2. Identation
 2.1. Curly brackets <br />
@@ -17,6 +18,8 @@
 5. Markers
 
 6. Operands and Atribution Signs
+
+7. Javadoc
 ***
 
 
@@ -29,13 +32,24 @@ private JSONObject eventDATA;
 ```
 Ex2: 
 ```java
-private SearchView searchView
+private SearchView searchView;
 ```
 
+Ex1.:
 
 There is a table of variables format:
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/3764/TgOqVD.jpg)
 
+To spaces on names of variables:
+
+Ex1:
+
+```java
+private int itemId; //this is fine
+private Color color; //this too
+
+private int   itemId;  //permitted, but future edits
+```
 
 ### **1.2 Classes: Use the camelCase standard with the first letter in uppercase.**
 Ex1:
@@ -100,6 +114,7 @@ else
 {
 }
 ```
+**Note:** always use else if have some if on code.
 
 Ex2: 
 
@@ -119,6 +134,9 @@ switch(number)
         break;
 }
 ```
+
+**Note:** The default case is allways present if have a switch on code.
+
 Exception: In try-catch, the "catch" parte should be on the same line.
 
 ```java
@@ -156,7 +174,7 @@ Ex1:
 
 ```java
 getDataTime (int month, int year, int day, int hour,
-                        int minute, int second)
+             int minute, int second)
 {
     //function
 }
@@ -166,7 +184,7 @@ Ex2:
 
 ```java
 variablesAverage = (variable1 + variable2 + variable 3 + 
-                                 variable 4)/4; 
+                    variable 4)/4; 
 ```
 <br />
 <br />
@@ -280,3 +298,19 @@ b = c + a;
 ```
 Ps: In example one, notice that for increment operation is not use space between the number and the operand.
 
+## **7. Javadoc - Will be implemented on code soon**
+
+The basic formatting of Javadoc blocks is as seen in this example:
+
+Ex1:
+```java
+/**
+ * Javadoc Example
+ */
+```
+
+Ex2:
+
+```java
+/** Comment of one line in Javadoc */
+```
