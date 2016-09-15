@@ -5,7 +5,6 @@
 1.3. Methods: Use the camelCase standard. Don't use spaces between variables or types and the braces.<br />
 1.4. Abbreviations: Use it just in variables, and, when declared, and should have and comentary explaining it<br />
 
-
 2. Identation
 2.1. Curly brackets <br />
 2.2. Parentheses <br />
@@ -93,8 +92,6 @@ Ex2:
 int id = item.getItemId(); //id is a identifier
 ```
 
-<br />
-<br />
 <br />
 
 ## 2. Identation
@@ -187,8 +184,7 @@ variablesAverage = (variable1 + variable2 + variable 3 +
                     variable 4)/4; 
 ```
 <br />
-<br />
-<br />
+
 ## **3. Headers**
 Every class should have an Header with the file's name and purpose.
 
@@ -202,8 +198,7 @@ Ex1:
 ```
 
 <br />
-<br />
-<br />
+
 
 ## **4. Comentaries**
 All comments must be in english, starting with uppercase. For one line comment use "#", and more lines use "/**/"
@@ -224,8 +219,7 @@ Ex2:
 ```
 
 <br />
-<br />
-<br />
+
 
 ## **5. Markers**
 The markers will only be included in the code in upercase and with the restritions bellow.
@@ -275,9 +269,6 @@ switch (checkedButton)
 ```
 
 <br />
-<br />
-<br />
-
 
 ## **6. Operands and Atribution Signs**
 
