@@ -1,11 +1,11 @@
 ## Sumário
-1. Declaração de Nomes  
-1.1. Váriaveis
-1.2. Classes:
-1.3. Métodos:
-1.4. Abreviações: 
+1. Declaração de Nomes <br /> 
+1.1. Váriaveis <br />
+1.2. Classes: <br />
+1.3. Métodos: <br />
+1.4. Abreviações: <br />
 
-2. Identação
+2. Identação <br />
 2.1. Chaves <br />
 2.2. Parênteses <br />
 2.3. Chaves <br />
