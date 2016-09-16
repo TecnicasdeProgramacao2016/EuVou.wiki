@@ -245,7 +245,7 @@ b = c + a;
 ```
 Ps: No exemplo um, note que para a operação de incremento não é utilizado espaço entre o número e o operando.
 
-## **7. Javadoc **
+## **7.Javadoc**
 
 A formatação baśica do javadoc é exemplicada a baixo. Esta técnica  deve ser utilizada em métodos e classes.
 Ex1:
@@ -260,4 +260,4 @@ Ex2:
 ```java
 /** Comment of one line in Javadoc */
 ```
-## **8. Referências **
+## **8.Referências**
