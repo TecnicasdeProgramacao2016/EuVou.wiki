@@ -261,3 +261,5 @@ Ex2:
 /** Comment of one line in Javadoc */
 ```
 ## **8.Referências**
+
+Para a realização desta wiki foram utilizadas algumas técnicas de acordo com
