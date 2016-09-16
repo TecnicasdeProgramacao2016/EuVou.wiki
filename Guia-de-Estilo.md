@@ -1,3 +1,26 @@
+## Sumário
+1. Declaração de Nomes  
+1.1. Váriaveis: Use the camelCase standard.<br />
+1.2. Classes: Use the camelCase standard with the first letter in uppercase.<br />
+1.3. Métodos: Use the camelCase standard. Don't use spaces between variables or types and the braces.<br />
+1.4. Abreviações: Use it just in variables, and, when declared, and should have and comentary explaining it<br />
+
+2. Identação
+2.1. Chaves <br />
+2.2. Parênteses <br />
+2.3. Chaves <br />
+
+3. Headers
+
+4. Comentários
+
+5. Marcadores
+
+6. Operações e Atribuições de Sinais
+
+7. Javadoc
+
+8. Referências
 
 ##1. Declaração de nomes
 ### **1.1 Variáveis: Use CamelCase como padrão.**
