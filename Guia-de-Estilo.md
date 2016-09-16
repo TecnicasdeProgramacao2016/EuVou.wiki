@@ -1,9 +1,9 @@
 ## Sumário
 1. Declaração de Nomes  
-1.1. Váriaveis: Use the camelCase standard.<br />
-1.2. Classes: Use the camelCase standard with the first letter in uppercase.<br />
-1.3. Métodos: Use the camelCase standard. Don't use spaces between variables or types and the braces.<br />
-1.4. Abreviações: Use it just in variables, and, when declared, and should have and comentary explaining it<br />
+1.1. Váriaveis
+1.2. Classes:
+1.3. Métodos:
+1.4. Abreviações: 
 
 2. Identação
 2.1. Chaves <br />
