@@ -262,4 +262,4 @@ Ex2:
 ```
 ## **8.Referências**
 
-Para a realização desta wiki foram utilizadas algumas técnicas de acordo com
+Para a realização desta wiki foram utilizadas algumas técnicas de acordo com [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html#s2.1-file-name)
